@@ -4,12 +4,13 @@
  
 ### SAP ABAP Developer · Consultor Técnico SAP
  
-**ABAP Cloud · S/4HANA · SAP BTP · Integration Suite · CAP · Fiori**
+**ABAP Cloud · S/4HANA · SAP BTP · Integration Suite · CAP · Fiori · Joule Studio**
  
 [![SAP Certified](https://img.shields.io/badge/SAP%20Certified-ABAP%20Cloud-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://github.com/alcaan16)
 [![SAP Certified](https://img.shields.io/badge/SAP%20Certified-CAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://github.com/alcaan16)
 [![SAP Certified](https://img.shields.io/badge/SAP%20Certified-Integration%20Suite-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://github.com/alcaan16)
 [![SAP Certified](https://img.shields.io/badge/SAP%20Certified-Fiori-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://github.com/alcaan16)
+[![SAP Certified](https://img.shields.io/badge/SAP%20Certified-Joule%20Studio-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://github.com/alcaan16)
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alcaan--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alcaan-dev)
 [![Email](https://img.shields.io/badge/Email-angelalferezcastro%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:angelalferezcastro@gmail.com)
@@ -24,7 +25,7 @@ qué vive dentro del core, qué vive fuera y cómo se hablan las dos partes.
  
 Antes de escribir código SAP pasé **ocho años en una planta cárnica** gestionando recepción, lotes,
 caducidades y trazabilidad, y participé durante dos años en la implantación del ERP de la fábrica
-formando a 40–50 operarios de planta.
+formando a 40-50 operarios de planta.
  
 Cuando un requerimiento habla de entradas de mercancía o de diferencias de inventario, no necesito
 que me lo traduzcan.
@@ -44,12 +45,12 @@ que me lo traduzcan.
 ![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
  
 Business object **RAP managed con draft** sobre un árbol de composición de tres niveles
-—entrada → posición → lote— con **6 determinations, 7 validations y 4 acciones** con feature control
+(entrada → posición → lote) con **6 determinations, 7 validations y 4 acciones** con feature control
 por instancia, expuesto como servicio **OData V4**.
  
 La lógica de negocio vive en **clases ABAP independientes** de la implementación del comportamiento,
 con **32 tests de ABAP Unit**. Sobrevivieron sin una línea de cambio a dos refactorizaciones del
-modelo de datos — el historial de commits lo enseña.
+modelo de datos: el historial de commits lo enseña.
  
 > **Las reglas que lo separan de un tutorial salen de haber estado delante de la báscula.**
 > Plausibilidad del peso medio por pieza: 500 pollos y 6.500 kg no son una desviación, son un error
@@ -84,7 +85,7 @@ automático por fecha de caducidad (FEFO): cuando el lote que antes caduca no ba
 producción entre varios y deja el rastro completo de cuál salió de dónde.
  
 > **Lo que separa esto de un ejercicio de CAP genérico:** de los 4 productos del catálogo de ejemplo,
-> solo el que caduca de verdad —aceite de oliva— recibió lotes con fecha de caducidad. Un palet o un
+> solo el que caduca de verdad (aceite de oliva) recibió lotes con fecha de caducidad. Un palet o un
 > escáner de códigos de barras no la necesitan, y el modelo no se la fuerza.
  
 ![Modelo de datos](https://raw.githubusercontent.com/alcaan16/cap-lot-traceability/main/docs/modelo-datos-trazabilidad.svg)
@@ -109,7 +110,7 @@ capturado de la API, aplana la jerarquía Receipt → Item → Batch y entrega p
 **Exception Subprocess** que captura cualquier fallo de entrega en vez de dejarlo sin resolver.
  
 > **Lo que separa esto de un tutorial de Integration Suite:** la Exception Subprocess no se dio por
-> buena en el diseño. Se probó deteniendo la aplicación externa a mitad de una ejecución real — la
+> buena en el diseño. Se probó deteniendo la aplicación externa a mitad de una ejecución real: la
 > llamada HTTP falló, la ejecución saltó a la rama de captura de errores, y el mensaje completo
 > terminó marcado como **Completed**, no como Failed.
  
@@ -124,7 +125,7 @@ capturado de la API, aplana la jerarquía Receipt → Item → Batch y entrega p
 </tr>
 </table>
 El README del repositorio documenta por qué el origen es un payload de muestra y no un sondeo en
-vivo —restricciones de acceso de un tenant compartido, no una limitación oculta— y cómo se expone la
+vivo (restricciones de acceso de un tenant compartido, no una limitación oculta) y cómo se expone la
 aplicación externa con un túnel real.
  
 ---
@@ -137,7 +138,7 @@ La capa sobre la que se apoya el modelo de programación de CAP.
 |---|---|---|
 | **[canister-api](https://github.com/alcaan16/canister-api)** | API REST con arquitectura MVC, filtrado y paginación | ![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | **[mundoacuatico](https://github.com/alcaan16/mundoacuatico)** | SPA que consume esa API: estado global, rutas protegidas, carga diferida | ![React](https://img.shields.io/badge/-React%2019-61DAFB?style=flat-square&logo=react&logoColor=black) ![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square) |
-| **[PokeApi](https://github.com/alcaan16/PokeApi)** | Sitio estático generado en build sobre una API pública, con rutas por entidad — en producción en [pokedex-alcaan16.netlify.app](https://pokedex-alcaan16.netlify.app) | ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **[PokeApi](https://github.com/alcaan16/PokeApi)** | Sitio estático generado en build sobre una API pública, con rutas por entidad, en producción en [pokedex-alcaan16.netlify.app](https://pokedex-alcaan16.netlify.app) | ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
  
 ---
  
@@ -181,16 +182,17 @@ La capa sobre la que se apoya el modelo de programación de CAP.
  
 ## 🎓 Certificaciones
  
-Cuatro certificaciones SAP en 2026 y tres proyectos públicos que las respaldan.
+Cinco certificaciones SAP en 2026, y tres proyectos públicos que respaldan las de ABAP Cloud, CAP e Integration Suite.
  
 | Credencial | Código |
 |---|---|
-| SAP Certified Associate — Back-End Developer, ABAP Cloud | `C_ABAPD` |
-| SAP Certified Associate — Backend Developer, SAP Cloud Application Programming Model | `C_CPE` |
-| SAP Certified Associate — Integration Developer | `C_CPI` |
-| SAP Certified Associate — Fiori Application Developer | `C_FIORD_2601` |
+| SAP Certified Associate: Back-End Developer, ABAP Cloud | `C_ABAPD` |
+| SAP Certified Associate: Backend Developer, SAP Cloud Application Programming Model | `C_CPE` |
+| SAP Certified Associate: Integration Developer | `C_CPI` |
+| SAP Certified Associate: Fiori Application Developer | `C_FIORD_2601` |
+| SAP Certified: Joule Studio Developer (examen práctico) | `C_JSD_2610` |
  
-Formación oficial en ABAP Cloud y SAP BTP: **270 h** en Experis Academy — ABAP Cloud 205 h + SAP BTP 65 h.
+Formación oficial en ABAP Cloud y SAP BTP: **270 h** en Experis Academy (ABAP Cloud 205 h + SAP BTP 65 h).
  
 ---
  
@@ -198,6 +200,6 @@ Formación oficial en ABAP Cloud y SAP BTP: **270 h** en Experis Academy — ABA
   
 📧 **angelalferezcastro@gmail.com** · 💼 **[linkedin.com/in/alcaan-dev](https://linkedin.com/in/alcaan-dev)** · 🌐 **[alcaan16.es](https://alcaan16.es)**
  
-<sub>Abierto a incorporación en plantilla como SAP ABAP Developer — en remoto o híbrido, con disponibilidad para viajar.</sub>
+<sub>Abierto a incorporación en plantilla como SAP ABAP Developer, en remoto o híbrido, con disponibilidad para viajar.</sub>
  
 </div>
