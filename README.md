@@ -45,7 +45,7 @@ que me lo traduzcan.
 ![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
  
 Business object **RAP managed con draft** sobre un árbol de composición de tres niveles
-(entrada → posición → lote) con **6 determinations, 7 validations y 4 acciones** con feature control
+(entrada → posición → lote) con **7 determinations, 7 validations y 4 acciones** con feature control
 por instancia, expuesto como servicio **OData V4**.
  
 La lógica de negocio vive en **clases ABAP independientes** de la implementación del comportamiento,
@@ -200,6 +200,6 @@ Formación oficial en ABAP Cloud y SAP BTP: **270 h** en Experis Academy (ABAP C
   
 📧 **angelalferezcastro@gmail.com** · 💼 **[linkedin.com/in/alcaan-dev](https://linkedin.com/in/alcaan-dev)** · 🌐 **[alcaan16.es](https://alcaan16.es)**
  
-<sub>Abierto a incorporación en plantilla como SAP ABAP Developer, en remoto o híbrido, con disponibilidad para viajar.</sub>
+<sub>Disponible ya para mi primer proyecto SAP, por cuenta ajena. Con base en Córdoba, cerca de Sevilla y Málaga: remoto, híbrido o presencial, y viajo a cliente.</sub>
  
 </div>
