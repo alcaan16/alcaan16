@@ -73,6 +73,37 @@ documento de decisiones técnicas con las alternativas descartadas y el motivo d
  
 ---
  
+### [`fiori-goods-receipt`](https://github.com/alcaan16/fiori-goods-receipt) · Interfaz Fiori Elements de la entrada de mercancía
+ 
+![Fiori Elements](https://img.shields.io/badge/Fiori%20Elements-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![OData V4](https://img.shields.io/badge/OData%20V4-0FAAFF?style=flat-square)
+![Side effects](https://img.shields.io/badge/Side%20effects-0FAAFF?style=flat-square)
+![CAP](https://img.shields.io/badge/CAP-r%C3%A9plica%20del%20servicio-0FAAFF?style=flat-square)
+![OPA5](https://img.shields.io/badge/OPA5-4%20tests-16A34A?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+ 
+App **SAP Fiori Elements** (List Report y Object Page, flexible column layout) para el servicio de
+`zgr-goods-receipt`. La interfaz sale de las anotaciones del backend: estados con texto y color,
+los grupos de **albarán y báscula** de la doble unidad y los lotes por caducidad.
+ 
+> **Lo que separa esto de un tutorial de Fiori Elements:** la columna de kg por pieza avisa en
+> rojo mientras se teclea en borrador, pero la regla que bloquea sigue en el backend. Y como el
+> trial de SAP BTP está fuera de servicio, la app corre contra una réplica en CAP del contrato OData
+> de P1; los cambios de RAP están escritos y a la espera de un sistema donde activarlos.
+ 
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/alcaan16/fiori-goods-receipt/main/docs/img/02-entrada.png" alt="Entrada con desviación"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/alcaan16/fiori-goods-receipt/main/docs/img/05-side-effect.png" alt="Side effect en borrador"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Entrada y posiciones en dos columnas</b></sub></td>
+<td align="center"><sub><b>La desviación se recalcula sin guardar</b></sub></td>
+</tr>
+</table>
+ 
+---
+ 
 ### [`cap-lot-traceability`](https://github.com/alcaan16/cap-lot-traceability) · Trazabilidad de lote de proveedor a producto terminado
  
 ![CAP](https://img.shields.io/badge/CAP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
@@ -182,7 +213,7 @@ La capa sobre la que se apoya el modelo de programación de CAP.
  
 ## 🎓 Certificaciones
  
-Cinco certificaciones SAP en 2026, y tres proyectos públicos que respaldan las de ABAP Cloud, CAP e Integration Suite.
+Cinco certificaciones SAP en 2026, y cuatro proyectos públicos que respaldan las de ABAP Cloud, CAP, Integration Suite y Fiori.
  
 | Credencial | Código |
 |---|---|
